@@ -1,0 +1,1 @@
+Public OAuth client metadata document (CIMD) for Ben's self-hosted Rakazo server, so apps with a hosted MCP server can show their own Authorize screen. Contains no secrets. Do not rename or move client.json: its URL is the client ID.

@@ -1,0 +1,10 @@
+{
+  "client_id": "https://imafunguy.github.io/rakazo-oauth-client/client.json",
+  "client_name": "Rakazo (Ben's server)",
+  "client_uri": "https://imafunguy.github.io/rakazo-oauth-client/",
+  "redirect_uris": ["https://server1.tailb83c6f.ts.net/mcp/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "application_type": "web"
+}
